@@ -1,9 +1,9 @@
-LABEL org.opencontainers.image.source https://github.com/Vybe-OS/website
-
 # ==========================================
 # STAGE 1: Build Stage
 # ==========================================
 FROM node:24-alpine AS builder
+
+LABEL org.opencontainers.image.source https://github.com/Vybe-OS/website
 
 WORKDIR /app
 
